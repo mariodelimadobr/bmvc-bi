@@ -5,7 +5,7 @@ Aplicação web de Business Intelligence construída seguindo rigorosamente a ar
 ## Estrutura de Pastas
 
 ```text
-bmvc-bi-dashboard/
+bmvc-bi/
 ├── index.html
 ├── README.md
 ├── data/
