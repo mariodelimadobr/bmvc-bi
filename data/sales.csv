@@ -1,0 +1,421 @@
+id,date,branch,manager,employee,category,orders,revenue,profit
+PED-1060,2024-01-01,New York - US,Sarah Jenkins,Michael Brown,Licenças Cloud,13,133926,89908.85
+PED-1122,2024-01-06,New York - US,Sarah Jenkins,David Wilson,Suporte Premium,11,97042,55610.12
+PED-1004,2024-01-14,Udine - IT,Chiara Moretti,Sofia Gallo,Consultoria BI,3,12981,8716.0
+PED-1138,2024-01-17,Lisbon - PT,João Ferreira,Tiago Oliveira,Consultoria BI,13,59410,35729.95
+PED-1416,2024-01-17,New York - US,Sarah Jenkins,Emily Davis,Suporte Premium,13,75127,41163.23
+PED-1419,2024-01-20,New York - US,Sarah Jenkins,David Wilson,Licenças Cloud,14,81732,46651.79
+PED-1017,2024-01-24,São Paulo - BR,Fernanda Lima,Diego Martins,Consultoria BI,2,11216,6358.95
+PED-1286,2024-01-24,New York - US,Sarah Jenkins,David Wilson,Hardware & IoT,1,11741,3095.46
+PED-1215,2024-02-03,Lisbon - PT,João Ferreira,Mariana Santos,Consultoria BI,7,5775,3482.11
+PED-1073,2024-02-10,Lisbon - PT,João Ferreira,Tiago Oliveira,Enterprise SaaS,6,34152,26320.78
+PED-1111,2024-02-12,New York - US,Sarah Jenkins,Michael Brown,Licenças Cloud,9,103266,65929.75
+PED-1050,2024-02-20,Udine - IT,Chiara Moretti,Sofia Gallo,Hardware & IoT,5,17040,6772.97
+PED-1003,2024-02-24,Lisbon - PT,João Ferreira,Tiago Oliveira,Hardware & IoT,8,83632,24724.81
+PED-1076,2024-02-25,Tokyo - JP,Kenji Takahashi,Yuki Sato,Licenças Cloud,3,25092,14712.59
+PED-1131,2024-02-29,São Paulo - BR,Fernanda Lima,Rafael Souza,Consultoria BI,6,41646,23577.36
+PED-1360,2024-02-29,Lisbon - PT,João Ferreira,Tiago Oliveira,Suporte Premium,7,50190,20120.67
+PED-1080,2024-03-04,Udine - IT,Marco Rossi,Giulia Bianchi,Suporte Premium,3,14124,6006.15
+PED-1302,2024-03-09,Tokyo - JP,Kenji Takahashi,Yuki Sato,Enterprise SaaS,7,55937,37302.59
+PED-1279,2024-03-15,Tokyo - JP,Kenji Takahashi,Yuki Sato,Consultoria BI,15,21195,10212.88
+PED-1190,2024-03-18,São Paulo - BR,Fernanda Lima,Camila Alves,Enterprise SaaS,11,25069,18626.31
+PED-1260,2024-03-20,Udine - IT,Chiara Moretti,Sofia Gallo,Suporte Premium,8,25920,13510.85
+PED-1048,2024-03-22,New York - US,Sarah Jenkins,David Wilson,Hardware & IoT,11,27324,8490.54
+PED-1006,2024-03-29,Tokyo - JP,Kenji Takahashi,Haruto Watanabe,Enterprise SaaS,9,50427,39629.62
+PED-1148,2024-04-02,São Paulo - BR,Fernanda Lima,Camila Alves,Enterprise SaaS,2,9292,7409.92
+PED-1295,2024-04-02,Tokyo - JP,Kenji Takahashi,Aoi Kobayashi,Enterprise SaaS,9,16083,12977.64
+PED-1329,2024-04-05,São Paulo - BR,Fernanda Lima,Diego Martins,Suporte Premium,11,14729,6419.94
+PED-1015,2024-04-06,São Paulo - BR,Carlos Mendes,Juliana Rocha,Hardware & IoT,13,155337,50396.29
+PED-1079,2024-04-16,New York - US,Sarah Jenkins,David Wilson,Enterprise SaaS,13,149214,93714.1
+PED-1029,2024-04-20,São Paulo - BR,Carlos Mendes,Bruno Costa,Consultoria BI,13,33670,17836.05
+PED-1242,2024-04-23,São Paulo - BR,Carlos Mendes,Bruno Costa,Hardware & IoT,3,18258,7795.21
+PED-1320,2024-04-30,Lisbon - PT,João Ferreira,Mariana Santos,Enterprise SaaS,13,11752,8255.53
+PED-1248,2024-05-02,Udine - IT,Chiara Moretti,Sofia Gallo,Licenças Cloud,8,33136,20479.32
+PED-1401,2024-05-03,Tokyo - JP,Kenji Takahashi,Aoi Kobayashi,Suporte Premium,13,98878,47927.65
+PED-1035,2024-05-04,New York - US,Sarah Jenkins,Michael Brown,Suporte Premium,8,72304,42216.67
+PED-1305,2024-05-04,Lisbon - PT,João Ferreira,Tiago Oliveira,Suporte Premium,8,12544,7456.88
+PED-1016,2024-05-10,Tokyo - JP,Kenji Takahashi,Aoi Kobayashi,Licenças Cloud,9,44271,32947.17
+PED-1012,2024-05-15,Udine - IT,Chiara Moretti,Matteo Ricci,Licenças Cloud,7,79324,50907.79
+PED-1404,2024-05-15,New York - US,Sarah Jenkins,David Wilson,Hardware & IoT,1,4805,1236.05
+PED-1026,2024-05-18,São Paulo - BR,Fernanda Lima,Rafael Souza,Suporte Premium,4,21448,11448.85
+PED-1037,2024-05-19,Udine - IT,Chiara Moretti,Matteo Ricci,Suporte Premium,4,41140,21347.7
+PED-1022,2024-05-21,Lisbon - PT,João Ferreira,Mariana Santos,Licenças Cloud,9,31545,19021.99
+PED-1085,2024-05-21,Lisbon - PT,João Ferreira,Mariana Santos,Licenças Cloud,14,123634,70608.34
+PED-1296,2024-05-21,Tokyo - JP,Kenji Takahashi,Haruto Watanabe,Licenças Cloud,3,9054,6366.46
+PED-1053,2024-05-22,New York - US,Sarah Jenkins,David Wilson,Suporte Premium,7,83531,49803.68
+PED-1100,2024-05-31,Lisbon - PT,João Ferreira,Mariana Santos,Hardware & IoT,13,130273,55994.61
+PED-1031,2024-06-03,Tokyo - JP,Kenji Takahashi,Yuki Sato,Suporte Premium,14,14574,8654.03
+PED-1187,2024-06-03,Udine - IT,Chiara Moretti,Sofia Gallo,Suporte Premium,13,133822,65543.48
+PED-1380,2024-06-03,São Paulo - BR,Fernanda Lima,Diego Martins,Consultoria BI,12,82152,46903.79
+PED-1185,2024-06-05,Lisbon - PT,João Ferreira,Mariana Santos,Consultoria BI,6,68244,43881.4
+PED-1232,2024-06-06,Lisbon - PT,João Ferreira,Tiago Oliveira,Licenças Cloud,6,68652,41585.12
+PED-1342,2024-06-06,New York - US,Sarah Jenkins,Michael Brown,Licenças Cloud,10,109030,64230.62
+PED-1409,2024-06-06,Tokyo - JP,Kenji Takahashi,Aoi Kobayashi,Consultoria BI,1,8985,5857.07
+PED-1181,2024-06-08,New York - US,Sarah Jenkins,David Wilson,Licenças Cloud,12,135456,85816.63
+PED-1184,2024-06-10,Tokyo - JP,Kenji Takahashi,Aoi Kobayashi,Consultoria BI,4,25024,15910.85
+PED-1309,2024-06-10,Tokyo - JP,Kenji Takahashi,Yuki Sato,Suporte Premium,12,47040,19300.86
+PED-1008,2024-06-12,Udine - IT,Marco Rossi,Luca Ferrari,Consultoria BI,8,89720,58032.88
+PED-1104,2024-06-15,Udine - IT,Marco Rossi,Giulia Bianchi,Suporte Premium,2,6728,2694.8
+PED-1038,2024-06-16,Tokyo - JP,Kenji Takahashi,Haruto Watanabe,Hardware & IoT,11,65417,18822.9
+PED-1370,2024-06-18,Lisbon - PT,João Ferreira,Mariana Santos,Consultoria BI,1,5303,2783.91
+PED-1174,2024-06-22,São Paulo - BR,Carlos Mendes,Ana Silva,Suporte Premium,1,11842,4930.02
+PED-1198,2024-06-22,New York - US,Sarah Jenkins,David Wilson,Consultoria BI,14,40502,24869.17
+PED-1101,2024-06-23,Udine - IT,Marco Rossi,Elena Conti,Licenças Cloud,10,105660,74822.94
+PED-1351,2024-06-23,São Paulo - BR,Carlos Mendes,Juliana Rocha,Consultoria BI,3,34200,20606.72
+PED-1355,2024-06-24,São Paulo - BR,Carlos Mendes,Bruno Costa,Consultoria BI,6,49560,31562.48
+PED-1002,2024-06-27,Lisbon - PT,João Ferreira,Mariana Santos,Enterprise SaaS,2,8764,5841.49
+PED-1374,2024-06-27,Tokyo - JP,Kenji Takahashi,Yuki Sato,Hardware & IoT,13,135616,51239.35
+PED-1130,2024-07-04,Tokyo - JP,Kenji Takahashi,Aoi Kobayashi,Enterprise SaaS,8,28200,21398.17
+PED-1388,2024-07-05,São Paulo - BR,Carlos Mendes,Ana Silva,Licenças Cloud,2,5948,3977.64
+PED-1166,2024-07-09,Tokyo - JP,Kenji Takahashi,Aoi Kobayashi,Consultoria BI,13,38103,22529.32
+PED-1284,2024-07-14,Udine - IT,Marco Rossi,Luca Ferrari,Consultoria BI,15,72960,35120.47
+PED-1040,2024-07-23,São Paulo - BR,Carlos Mendes,Juliana Rocha,Consultoria BI,3,19554,12830.8
+PED-1201,2024-07-26,Lisbon - PT,João Ferreira,Tiago Oliveira,Suporte Premium,3,31755,15094.55
+PED-1373,2024-07-28,Udine - IT,Chiara Moretti,Matteo Ricci,Licenças Cloud,5,32555,23519.03
+PED-1391,2024-07-28,São Paulo - BR,Fernanda Lima,Camila Alves,Consultoria BI,3,21210,13461.82
+PED-1219,2024-07-31,Lisbon - PT,João Ferreira,Mariana Santos,Enterprise SaaS,6,58470,40210.37
+PED-1066,2024-08-06,Tokyo - JP,Kenji Takahashi,Yuki Sato,Suporte Premium,8,12976,6636.98
+PED-1043,2024-08-07,Lisbon - PT,João Ferreira,Tiago Oliveira,Consultoria BI,10,42500,26499.7
+PED-1280,2024-08-07,New York - US,Sarah Jenkins,Emily Davis,Suporte Premium,9,80028,46244.34
+PED-1343,2024-08-07,Udine - IT,Chiara Moretti,Matteo Ricci,Licenças Cloud,6,65766,41168.07
+PED-1051,2024-08-09,Tokyo - JP,Kenji Takahashi,Haruto Watanabe,Hardware & IoT,4,33364,10340.56
+PED-1146,2024-08-09,Udine - IT,Chiara Moretti,Matteo Ricci,Suporte Premium,15,149970,69826.22
+PED-1159,2024-08-11,Tokyo - JP,Kenji Takahashi,Aoi Kobayashi,Enterprise SaaS,12,139140,100777.74
+PED-1001,2024-08-16,São Paulo - BR,Fernanda Lima,Rafael Souza,Hardware & IoT,3,7437,2791.4
+PED-1398,2024-08-18,Udine - IT,Chiara Moretti,Matteo Ricci,Suporte Premium,15,14955,8933.77
+PED-1301,2024-08-19,São Paulo - BR,Fernanda Lima,Diego Martins,Enterprise SaaS,4,16704,10581.29
+PED-1233,2024-08-20,São Paulo - BR,Carlos Mendes,Bruno Costa,Suporte Premium,7,70014,29654.58
+PED-1081,2024-08-22,Lisbon - PT,João Ferreira,Tiago Oliveira,Consultoria BI,13,88959,45685.59
+PED-1082,2024-08-22,Udine - IT,Chiara Moretti,Matteo Ricci,Suporte Premium,1,5911,3045.11
+PED-1163,2024-08-22,Lisbon - PT,João Ferreira,Tiago Oliveira,Licenças Cloud,15,68145,43119.62
+PED-1182,2024-08-23,Tokyo - JP,Kenji Takahashi,Haruto Watanabe,Hardware & IoT,13,142051,47163.69
+PED-1411,2024-08-24,Udine - IT,Marco Rossi,Giulia Bianchi,Enterprise SaaS,4,6212,4437.56
+PED-1119,2024-08-28,Udine - IT,Chiara Moretti,Sofia Gallo,Suporte Premium,12,63348,30603.3
+PED-1408,2024-08-29,São Paulo - BR,Fernanda Lima,Camila Alves,Consultoria BI,9,16614,8848.45
+PED-1258,2024-08-31,Udine - IT,Marco Rossi,Luca Ferrari,Consultoria BI,13,82615,48872.26
+PED-1414,2024-09-01,Lisbon - PT,João Ferreira,Mariana Santos,Hardware & IoT,13,120250,52463.0
+PED-1067,2024-09-05,Tokyo - JP,Kenji Takahashi,Haruto Watanabe,Suporte Premium,9,94995,44026.34
+PED-1058,2024-09-12,New York - US,Sarah Jenkins,David Wilson,Licenças Cloud,6,44352,30578.12
+PED-1098,2024-09-15,Tokyo - JP,Kenji Takahashi,Yuki Sato,Suporte Premium,5,42450,21044.28
+PED-1059,2024-09-17,Udine - IT,Chiara Moretti,Sofia Gallo,Hardware & IoT,10,101240,30391.23
+PED-1239,2024-09-22,Lisbon - PT,João Ferreira,Mariana Santos,Consultoria BI,7,60494,35397.41
+PED-1141,2024-09-26,São Paulo - BR,Fernanda Lima,Camila Alves,Licenças Cloud,3,12267,7071.09
+PED-1378,2024-09-28,Udine - IT,Marco Rossi,Elena Conti,Consultoria BI,14,67970,42977.07
+PED-1298,2024-09-29,New York - US,Sarah Jenkins,Michael Brown,Suporte Premium,7,66248,28186.5
+PED-1392,2024-09-29,Udine - IT,Marco Rossi,Elena Conti,Suporte Premium,1,10799,5723.51
+PED-1281,2024-10-01,Lisbon - PT,João Ferreira,Tiago Oliveira,Hardware & IoT,13,34385,10526.51
+PED-1149,2024-10-04,Tokyo - JP,Kenji Takahashi,Haruto Watanabe,Suporte Premium,7,72954,40011.9
+PED-1235,2024-10-04,São Paulo - BR,Fernanda Lima,Rafael Souza,Licenças Cloud,2,23944,17802.66
+PED-1140,2024-10-07,São Paulo - BR,Carlos Mendes,Bruno Costa,Licenças Cloud,1,10295,6413.5
+PED-1274,2024-10-08,São Paulo - BR,Carlos Mendes,Ana Silva,Enterprise SaaS,11,104500,69506.54
+PED-1276,2024-10-08,São Paulo - BR,Carlos Mendes,Bruno Costa,Licenças Cloud,8,91664,54071.79
+PED-1332,2024-10-13,São Paulo - BR,Fernanda Lima,Rafael Souza,Enterprise SaaS,7,32221,25381.61
+PED-1197,2024-10-16,New York - US,Sarah Jenkins,David Wilson,Licenças Cloud,3,31647,21892.34
+PED-1249,2024-10-21,New York - US,Sarah Jenkins,David Wilson,Consultoria BI,7,20594,13018.15
+PED-1127,2024-10-22,Tokyo - JP,Kenji Takahashi,Yuki Sato,Licenças Cloud,13,66846,41291.59
+PED-1211,2024-10-26,Udine - IT,Marco Rossi,Luca Ferrari,Licenças Cloud,12,36876,25878.41
+PED-1272,2024-10-26,New York - US,Sarah Jenkins,Emily Davis,Enterprise SaaS,6,48282,36269.17
+PED-1208,2024-10-28,Tokyo - JP,Kenji Takahashi,Yuki Sato,Licenças Cloud,15,97905,72067.32
+PED-1071,2024-11-04,Udine - IT,Chiara Moretti,Matteo Ricci,Hardware & IoT,2,15194,4885.17
+PED-1245,2024-11-11,Udine - IT,Chiara Moretti,Matteo Ricci,Enterprise SaaS,2,3088,2500.38
+PED-1336,2024-11-11,Tokyo - JP,Kenji Takahashi,Haruto Watanabe,Enterprise SaaS,2,1770,1431.21
+PED-1150,2024-11-12,Tokyo - JP,Kenji Takahashi,Haruto Watanabe,Suporte Premium,7,37681,15318.96
+PED-1135,2024-11-19,São Paulo - BR,Fernanda Lima,Camila Alves,Suporte Premium,5,56340,33376.14
+PED-1385,2024-11-19,Tokyo - JP,Kenji Takahashi,Yuki Sato,Licenças Cloud,4,11844,8603.83
+PED-1252,2024-11-23,New York - US,Sarah Jenkins,Michael Brown,Hardware & IoT,8,73864,24623.53
+PED-1202,2024-11-28,Udine - IT,Marco Rossi,Elena Conti,Licenças Cloud,1,7531,4690.76
+PED-1009,2024-11-29,New York - US,Sarah Jenkins,Michael Brown,Consultoria BI,12,143988,87776.1
+PED-1358,2024-12-02,Udine - IT,Marco Rossi,Elena Conti,Hardware & IoT,6,59832,19461.79
+PED-1033,2024-12-03,Tokyo - JP,Kenji Takahashi,Haruto Watanabe,Consultoria BI,15,123810,66492.14
+PED-1387,2024-12-04,São Paulo - BR,Fernanda Lima,Diego Martins,Consultoria BI,12,55632,31479.16
+PED-1410,2024-12-07,New York - US,Sarah Jenkins,Emily Davis,Enterprise SaaS,15,153030,115510.73
+PED-1062,2024-12-13,São Paulo - BR,Fernanda Lima,Diego Martins,Suporte Premium,6,13980,7880.31
+PED-1010,2024-12-16,Lisbon - PT,João Ferreira,Mariana Santos,Licenças Cloud,7,36554,27338.91
+PED-1237,2024-12-22,New York - US,Sarah Jenkins,Michael Brown,Hardware & IoT,13,39975,11486.71
+PED-1220,2024-12-24,Tokyo - JP,Kenji Takahashi,Aoi Kobayashi,Hardware & IoT,13,39117,9881.74
+PED-1406,2024-12-25,São Paulo - BR,Carlos Mendes,Juliana Rocha,Hardware & IoT,12,11820,3224.1
+PED-1324,2025-01-02,São Paulo - BR,Carlos Mendes,Juliana Rocha,Hardware & IoT,4,15776,5741.77
+PED-1226,2025-01-04,Lisbon - PT,João Ferreira,Tiago Oliveira,Enterprise SaaS,2,12344,9284.96
+PED-1192,2025-01-20,New York - US,Sarah Jenkins,David Wilson,Hardware & IoT,1,8181,2132.79
+PED-1397,2025-01-21,Tokyo - JP,Kenji Takahashi,Aoi Kobayashi,Enterprise SaaS,13,61373,44125.81
+PED-1028,2025-01-24,São Paulo - BR,Carlos Mendes,Juliana Rocha,Licenças Cloud,6,46434,29356.52
+PED-1030,2025-01-24,Lisbon - PT,João Ferreira,Mariana Santos,Licenças Cloud,3,16089,10337.59
+PED-1056,2025-01-24,New York - US,Sarah Jenkins,David Wilson,Licenças Cloud,1,9318,6849.8
+PED-1312,2025-01-24,São Paulo - BR,Fernanda Lima,Rafael Souza,Suporte Premium,12,49800,23870.46
+PED-1091,2025-01-26,São Paulo - BR,Carlos Mendes,Juliana Rocha,Licenças Cloud,8,79168,55546.88
+PED-1223,2025-01-26,New York - US,Sarah Jenkins,Michael Brown,Consultoria BI,5,14195,9082.93
+PED-1095,2025-01-29,New York - US,Sarah Jenkins,David Wilson,Suporte Premium,13,49829,21840.46
+PED-1283,2025-01-30,Udine - IT,Chiara Moretti,Sofia Gallo,Suporte Premium,6,13326,6398.7
+PED-1057,2025-02-07,New York - US,Sarah Jenkins,Michael Brown,Consultoria BI,10,59430,36411.42
+PED-1347,2025-02-13,Lisbon - PT,João Ferreira,Mariana Santos,Licenças Cloud,12,50808,32399.8
+PED-1345,2025-02-15,Tokyo - JP,Kenji Takahashi,Yuki Sato,Licenças Cloud,6,33450,23313.81
+PED-1291,2025-02-18,Lisbon - PT,João Ferreira,Mariana Santos,Consultoria BI,14,130550,74200.46
+PED-1044,2025-02-20,New York - US,Sarah Jenkins,Emily Davis,Enterprise SaaS,2,22384,15774.34
+PED-1403,2025-02-20,Udine - IT,Chiara Moretti,Sofia Gallo,Suporte Premium,11,125906,67512.2
+PED-1178,2025-02-22,New York - US,Sarah Jenkins,Michael Brown,Consultoria BI,5,30875,15560.9
+PED-1292,2025-02-24,Lisbon - PT,João Ferreira,Mariana Santos,Suporte Premium,8,13688,6716.52
+PED-1027,2025-03-14,Lisbon - PT,João Ferreira,Tiago Oliveira,Hardware & IoT,13,111137,44621.44
+PED-1200,2025-03-14,New York - US,Sarah Jenkins,Michael Brown,Hardware & IoT,3,10014,2557.91
+PED-1361,2025-03-15,Udine - IT,Chiara Moretti,Matteo Ricci,Suporte Premium,2,19192,8394.43
+PED-1254,2025-03-16,Lisbon - PT,João Ferreira,Mariana Santos,Enterprise SaaS,5,44540,32937.5
+PED-1303,2025-03-20,São Paulo - BR,Carlos Mendes,Juliana Rocha,Consultoria BI,4,40952,22268.91
+PED-1311,2025-03-20,Tokyo - JP,Kenji Takahashi,Haruto Watanabe,Consultoria BI,15,15765,8235.03
+PED-1011,2025-03-25,New York - US,Sarah Jenkins,Michael Brown,Enterprise SaaS,13,77584,54326.87
+PED-1288,2025-03-28,Udine - IT,Marco Rossi,Luca Ferrari,Hardware & IoT,8,85792,27000.88
+PED-1147,2025-03-29,São Paulo - BR,Fernanda Lima,Diego Martins,Consultoria BI,11,82379,41464.25
+PED-1316,2025-03-29,Udine - IT,Marco Rossi,Luca Ferrari,Suporte Premium,15,155520,80221.66
+PED-1299,2025-04-01,São Paulo - BR,Carlos Mendes,Bruno Costa,Licenças Cloud,11,106920,67875.55
+PED-1169,2025-04-04,São Paulo - BR,Fernanda Lima,Diego Martins,Consultoria BI,2,10728,6381.23
+PED-1107,2025-04-05,Udine - IT,Chiara Moretti,Matteo Ricci,Enterprise SaaS,1,3518,2738.85
+PED-1243,2025-04-06,New York - US,Sarah Jenkins,Michael Brown,Consultoria BI,4,44816,30083.65
+PED-1102,2025-04-07,Lisbon - PT,João Ferreira,Tiago Oliveira,Licenças Cloud,5,52210,39053.41
+PED-1052,2025-04-11,Udine - IT,Marco Rossi,Elena Conti,Hardware & IoT,7,43246,12788.73
+PED-1025,2025-04-16,Lisbon - PT,João Ferreira,Mariana Santos,Enterprise SaaS,12,133668,84448.07
+PED-1321,2025-04-18,São Paulo - BR,Carlos Mendes,Ana Silva,Hardware & IoT,9,74439,23421.5
+PED-1278,2025-04-20,Lisbon - PT,João Ferreira,Mariana Santos,Licenças Cloud,15,55200,40670.51
+PED-1275,2025-04-21,São Paulo - BR,Carlos Mendes,Bruno Costa,Consultoria BI,12,102468,51245.17
+PED-1155,2025-04-22,New York - US,Sarah Jenkins,David Wilson,Enterprise SaaS,5,15850,12957.46
+PED-1063,2025-04-26,New York - US,Sarah Jenkins,Michael Brown,Hardware & IoT,1,1557,449.92
+PED-1186,2025-04-28,São Paulo - BR,Carlos Mendes,Bruno Costa,Hardware & IoT,3,32007,8660.26
+PED-1032,2025-04-29,Udine - IT,Chiara Moretti,Sofia Gallo,Licenças Cloud,4,29480,21534.8
+PED-1203,2025-05-01,Tokyo - JP,Kenji Takahashi,Aoi Kobayashi,Licenças Cloud,4,38196,22834.86
+PED-1157,2025-05-02,Lisbon - PT,João Ferreira,Mariana Santos,Hardware & IoT,5,8290,2199.77
+PED-1313,2025-05-05,Lisbon - PT,João Ferreira,Tiago Oliveira,Licenças Cloud,8,76344,51894.4
+PED-1216,2025-05-07,Lisbon - PT,João Ferreira,Mariana Santos,Enterprise SaaS,9,60372,38247.83
+PED-1417,2025-05-11,Tokyo - JP,Kenji Takahashi,Aoi Kobayashi,Licenças Cloud,13,52013,36226.67
+PED-1340,2025-05-12,Lisbon - PT,João Ferreira,Tiago Oliveira,Hardware & IoT,3,15615,4688.03
+PED-1093,2025-05-13,New York - US,Sarah Jenkins,Emily Davis,Suporte Premium,9,57888,28081.51
+PED-1154,2025-05-13,Udine - IT,Marco Rossi,Giulia Bianchi,Suporte Premium,4,41628,18449.12
+PED-1326,2025-05-13,Udine - IT,Chiara Moretti,Matteo Ricci,Enterprise SaaS,2,14880,10354.29
+PED-1041,2025-05-15,New York - US,Sarah Jenkins,Michael Brown,Licenças Cloud,14,135800,93798.14
+PED-1132,2025-05-15,Lisbon - PT,João Ferreira,Mariana Santos,Hardware & IoT,3,6279,2272.36
+PED-1088,2025-05-17,São Paulo - BR,Fernanda Lima,Camila Alves,Hardware & IoT,13,109369,38713.34
+PED-1418,2025-05-17,Udine - IT,Marco Rossi,Luca Ferrari,Enterprise SaaS,4,38688,26667.05
+PED-1318,2025-05-18,Tokyo - JP,Kenji Takahashi,Haruto Watanabe,Licenças Cloud,12,135756,94746.67
+PED-1069,2025-05-21,New York - US,Sarah Jenkins,David Wilson,Hardware & IoT,5,40030,10227.53
+PED-1251,2025-05-22,Udine - IT,Marco Rossi,Giulia Bianchi,Consultoria BI,7,76174,42933.72
+PED-1396,2025-05-23,Lisbon - PT,João Ferreira,Mariana Santos,Consultoria BI,4,37128,22328.24
+PED-1136,2025-05-27,Tokyo - JP,Kenji Takahashi,Yuki Sato,Licenças Cloud,14,122024,69716.05
+PED-1206,2025-05-27,São Paulo - BR,Fernanda Lima,Camila Alves,Suporte Premium,15,37200,20172.82
+PED-1156,2025-05-28,Udine - IT,Marco Rossi,Elena Conti,Enterprise SaaS,3,3129,2164.17
+PED-1325,2025-05-31,New York - US,Sarah Jenkins,Emily Davis,Enterprise SaaS,6,44712,31825.98
+PED-1349,2025-06-01,Udine - IT,Chiara Moretti,Sofia Gallo,Enterprise SaaS,8,84768,60680.91
+PED-1134,2025-06-04,Tokyo - JP,Kenji Takahashi,Aoi Kobayashi,Enterprise SaaS,15,126330,101094.56
+PED-1165,2025-06-06,New York - US,Sarah Jenkins,David Wilson,Licenças Cloud,2,4588,3286.63
+PED-1090,2025-06-13,New York - US,Sarah Jenkins,David Wilson,Consultoria BI,9,8694,5071.43
+PED-1077,2025-06-16,Tokyo - JP,Kenji Takahashi,Yuki Sato,Licenças Cloud,6,37974,26667.09
+PED-1234,2025-06-17,Tokyo - JP,Kenji Takahashi,Aoi Kobayashi,Consultoria BI,12,106164,55209.07
+PED-1013,2025-06-26,Udine - IT,Marco Rossi,Elena Conti,Suporte Premium,9,45936,25237.37
+PED-1246,2025-06-26,Udine - IT,Chiara Moretti,Matteo Ricci,Licenças Cloud,15,166125,109495.56
+PED-1372,2025-07-02,Lisbon - PT,João Ferreira,Mariana Santos,Licenças Cloud,9,39420,29484.39
+PED-1087,2025-07-07,Lisbon - PT,João Ferreira,Tiago Oliveira,Licenças Cloud,14,147098,88799.99
+PED-1271,2025-07-14,New York - US,Sarah Jenkins,David Wilson,Suporte Premium,7,50848,28661.77
+PED-1189,2025-07-16,Lisbon - PT,João Ferreira,Tiago Oliveira,Suporte Premium,2,11770,5794.94
+PED-1244,2025-07-16,Udine - IT,Chiara Moretti,Matteo Ricci,Suporte Premium,11,39182,20310.45
+PED-1045,2025-07-20,São Paulo - BR,Carlos Mendes,Bruno Costa,Hardware & IoT,11,56001,15249.99
+PED-1112,2025-07-23,Udine - IT,Chiara Moretti,Sofia Gallo,Enterprise SaaS,8,52000,36486.82
+PED-1070,2025-08-08,Udine - IT,Chiara Moretti,Sofia Gallo,Consultoria BI,15,144735,71805.28
+PED-1277,2025-08-11,New York - US,Sarah Jenkins,David Wilson,Enterprise SaaS,15,33975,25496.87
+PED-1108,2025-08-14,Tokyo - JP,Kenji Takahashi,Haruto Watanabe,Consultoria BI,12,88728,59317.8
+PED-1257,2025-08-14,São Paulo - BR,Fernanda Lima,Diego Martins,Licenças Cloud,13,127504,77260.3
+PED-1371,2025-08-14,Udine - IT,Chiara Moretti,Sofia Gallo,Suporte Premium,9,23886,12290.37
+PED-1348,2025-08-19,São Paulo - BR,Fernanda Lima,Diego Martins,Licenças Cloud,3,33528,20471.07
+PED-1143,2025-08-27,New York - US,Sarah Jenkins,Emily Davis,Enterprise SaaS,3,13488,10682.88
+PED-1270,2025-09-01,New York - US,Sarah Jenkins,David Wilson,Licenças Cloud,6,51966,32206.48
+PED-1019,2025-09-03,Lisbon - PT,João Ferreira,Mariana Santos,Consultoria BI,13,44798,26335.66
+PED-1262,2025-09-04,Lisbon - PT,João Ferreira,Tiago Oliveira,Suporte Premium,5,42900,24159.12
+PED-1331,2025-09-04,Udine - IT,Marco Rossi,Elena Conti,Licenças Cloud,11,106216,65465.8
+PED-1357,2025-09-06,São Paulo - BR,Carlos Mendes,Ana Silva,Consultoria BI,11,28501,17540.31
+PED-1084,2025-09-09,Lisbon - PT,João Ferreira,Mariana Santos,Consultoria BI,9,70362,43082.95
+PED-1247,2025-09-10,Tokyo - JP,Kenji Takahashi,Aoi Kobayashi,Licenças Cloud,5,41150,23233.07
+PED-1386,2025-09-10,Udine - IT,Chiara Moretti,Matteo Ricci,Consultoria BI,5,10750,5959.46
+PED-1097,2025-09-11,São Paulo - BR,Carlos Mendes,Bruno Costa,Enterprise SaaS,1,9866,6693.36
+PED-1103,2025-09-17,Lisbon - PT,João Ferreira,Mariana Santos,Hardware & IoT,11,46827,13717.0
+PED-1227,2025-09-19,Tokyo - JP,Kenji Takahashi,Yuki Sato,Licenças Cloud,6,48750,27225.46
+PED-1287,2025-09-20,Udine - IT,Chiara Moretti,Sofia Gallo,Enterprise SaaS,11,61963,42971.88
+PED-1021,2025-09-21,Udine - IT,Marco Rossi,Giulia Bianchi,Suporte Premium,2,4406,2407.36
+PED-1253,2025-09-23,Tokyo - JP,Kenji Takahashi,Yuki Sato,Licenças Cloud,9,74619,55467.09
+PED-1294,2025-09-23,São Paulo - BR,Fernanda Lima,Camila Alves,Enterprise SaaS,12,52440,38578.13
+PED-1314,2025-09-23,New York - US,Sarah Jenkins,David Wilson,Licenças Cloud,8,19320,13728.08
+PED-1171,2025-09-24,New York - US,Sarah Jenkins,Michael Brown,Hardware & IoT,14,44058,15564.11
+PED-1118,2025-09-28,Lisbon - PT,João Ferreira,Tiago Oliveira,Enterprise SaaS,4,10632,7573.06
+PED-1168,2025-10-01,New York - US,Sarah Jenkins,David Wilson,Suporte Premium,4,13340,7088.17
+PED-1363,2025-10-03,Lisbon - PT,João Ferreira,Tiago Oliveira,Suporte Premium,2,13000,6115.16
+PED-1365,2025-10-03,São Paulo - BR,Carlos Mendes,Bruno Costa,Enterprise SaaS,3,20748,15741.24
+PED-1330,2025-10-06,São Paulo - BR,Carlos Mendes,Juliana Rocha,Hardware & IoT,13,95225,40544.42
+PED-1222,2025-10-08,New York - US,Sarah Jenkins,David Wilson,Licenças Cloud,5,6995,4901.1
+PED-1399,2025-10-10,Udine - IT,Chiara Moretti,Sofia Gallo,Consultoria BI,9,107901,55520.9
+PED-1236,2025-10-16,New York - US,Sarah Jenkins,David Wilson,Suporte Premium,5,28570,16292.68
+PED-1304,2025-10-18,Udine - IT,Chiara Moretti,Matteo Ricci,Suporte Premium,4,30300,13941.04
+PED-1113,2025-10-19,São Paulo - BR,Carlos Mendes,Bruno Costa,Licenças Cloud,12,107004,65020.29
+PED-1061,2025-10-21,Tokyo - JP,Kenji Takahashi,Haruto Watanabe,Hardware & IoT,9,76968,30690.77
+PED-1124,2025-10-21,Udine - IT,Marco Rossi,Elena Conti,Licenças Cloud,4,30120,16828.93
+PED-1413,2025-10-21,Udine - IT,Chiara Moretti,Sofia Gallo,Consultoria BI,14,29064,17272.94
+PED-1110,2025-10-22,Lisbon - PT,João Ferreira,Mariana Santos,Enterprise SaaS,4,47388,37303.44
+PED-1188,2025-10-23,New York - US,Sarah Jenkins,Emily Davis,Enterprise SaaS,8,64360,48030.39
+PED-1383,2025-10-23,New York - US,Sarah Jenkins,David Wilson,Suporte Premium,3,30225,17242.89
+PED-1339,2025-10-26,Tokyo - JP,Kenji Takahashi,Haruto Watanabe,Licenças Cloud,7,15309,10639.28
+PED-1162,2025-10-27,Tokyo - JP,Kenji Takahashi,Haruto Watanabe,Suporte Premium,10,78480,32948.71
+PED-1362,2025-10-29,Udine - IT,Chiara Moretti,Matteo Ricci,Consultoria BI,11,97009,56802.94
+PED-1344,2025-11-05,Tokyo - JP,Kenji Takahashi,Haruto Watanabe,Suporte Premium,3,17166,7967.31
+PED-1167,2025-11-06,São Paulo - BR,Fernanda Lima,Camila Alves,Licenças Cloud,14,22988,17095.71
+PED-1094,2025-11-08,New York - US,Sarah Jenkins,Emily Davis,Consultoria BI,5,22885,11537.04
+PED-1054,2025-11-09,São Paulo - BR,Carlos Mendes,Bruno Costa,Hardware & IoT,10,51490,12751.57
+PED-1328,2025-11-09,Lisbon - PT,João Ferreira,Mariana Santos,Hardware & IoT,4,40344,13519.28
+PED-1126,2025-11-10,São Paulo - BR,Fernanda Lima,Rafael Souza,Suporte Premium,15,124290,50097.51
+PED-1005,2025-11-20,São Paulo - BR,Carlos Mendes,Bruno Costa,Enterprise SaaS,6,38610,28600.17
+PED-1195,2025-11-23,Lisbon - PT,João Ferreira,Tiago Oliveira,Enterprise SaaS,6,14088,10306.68
+PED-1099,2025-11-28,Udine - IT,Marco Rossi,Luca Ferrari,Licenças Cloud,2,3740,2356.73
+PED-1333,2025-11-28,Lisbon - PT,João Ferreira,Tiago Oliveira,Enterprise SaaS,11,58058,45094.21
+PED-1193,2025-12-04,São Paulo - BR,Carlos Mendes,Ana Silva,Hardware & IoT,12,95664,41919.7
+PED-1384,2025-12-04,São Paulo - BR,Carlos Mendes,Ana Silva,Licenças Cloud,1,2835,2086.24
+PED-1407,2025-12-11,Lisbon - PT,João Ferreira,Mariana Santos,Consultoria BI,3,15609,9780.4
+PED-1139,2025-12-22,Udine - IT,Marco Rossi,Elena Conti,Consultoria BI,11,127600,78623.42
+PED-1228,2025-12-23,Lisbon - PT,João Ferreira,Tiago Oliveira,Enterprise SaaS,2,23592,17635.08
+PED-1180,2025-12-26,São Paulo - BR,Fernanda Lima,Diego Martins,Enterprise SaaS,7,7749,5516.91
+PED-1269,2025-12-26,New York - US,Sarah Jenkins,Michael Brown,Hardware & IoT,5,49715,14899.58
+PED-1382,2026-01-03,São Paulo - BR,Fernanda Lima,Rafael Souza,Licenças Cloud,14,59780,38793.81
+PED-1007,2026-01-10,Lisbon - PT,João Ferreira,Mariana Santos,Enterprise SaaS,11,49863,38624.56
+PED-1086,2026-01-11,Tokyo - JP,Kenji Takahashi,Haruto Watanabe,Hardware & IoT,12,112176,48582.84
+PED-1183,2026-01-11,São Paulo - BR,Fernanda Lima,Rafael Souza,Hardware & IoT,7,73136,23410.1
+PED-1229,2026-01-14,Lisbon - PT,João Ferreira,Mariana Santos,Hardware & IoT,14,150556,56551.51
+PED-1259,2026-01-18,Udine - IT,Marco Rossi,Elena Conti,Suporte Premium,7,62951,25687.22
+PED-1142,2026-01-19,Lisbon - PT,João Ferreira,Mariana Santos,Consultoria BI,15,130410,87828.11
+PED-1152,2026-01-22,Lisbon - PT,João Ferreira,Mariana Santos,Licenças Cloud,5,19545,14534.47
+PED-1225,2026-01-22,Lisbon - PT,João Ferreira,Mariana Santos,Licenças Cloud,2,15710,10533.41
+PED-1263,2026-01-24,New York - US,Sarah Jenkins,Emily Davis,Suporte Premium,5,55545,22514.02
+PED-1047,2026-01-26,Lisbon - PT,João Ferreira,Tiago Oliveira,Hardware & IoT,1,5850,1830.64
+PED-1151,2026-01-28,Udine - IT,Chiara Moretti,Sofia Gallo,Hardware & IoT,14,94388,24528.7
+PED-1218,2026-02-03,New York - US,Sarah Jenkins,Emily Davis,Enterprise SaaS,6,28500,21847.76
+PED-1210,2026-02-06,Udine - IT,Marco Rossi,Luca Ferrari,Enterprise SaaS,14,160272,110116.17
+PED-1083,2026-02-07,Tokyo - JP,Kenji Takahashi,Yuki Sato,Suporte Premium,12,132912,59620.32
+PED-1310,2026-02-11,Lisbon - PT,João Ferreira,Mariana Santos,Hardware & IoT,13,135538,52163.3
+PED-1078,2026-02-15,New York - US,Sarah Jenkins,Emily Davis,Enterprise SaaS,8,8936,6878.98
+PED-1089,2026-02-15,New York - US,Sarah Jenkins,Emily Davis,Consultoria BI,3,26364,13773.19
+PED-1300,2026-02-15,Udine - IT,Marco Rossi,Luca Ferrari,Consultoria BI,3,15948,8256.22
+PED-1265,2026-02-17,Udine - IT,Marco Rossi,Giulia Bianchi,Suporte Premium,12,31200,13670.49
+PED-1335,2026-02-17,São Paulo - BR,Fernanda Lima,Rafael Souza,Enterprise SaaS,2,10380,6755.76
+PED-1306,2026-02-19,Lisbon - PT,João Ferreira,Tiago Oliveira,Licenças Cloud,3,17139,10716.88
+PED-1137,2026-02-20,Lisbon - PT,João Ferreira,Tiago Oliveira,Consultoria BI,1,11584,6477.32
+PED-1133,2026-02-22,Lisbon - PT,João Ferreira,Tiago Oliveira,Suporte Premium,3,13812,6798.68
+PED-1231,2026-02-23,Lisbon - PT,João Ferreira,Mariana Santos,Licenças Cloud,6,41370,26426.65
+PED-1412,2026-02-23,Udine - IT,Marco Rossi,Giulia Bianchi,Suporte Premium,13,150059,72609.63
+PED-1285,2026-02-24,Udine - IT,Chiara Moretti,Sofia Gallo,Consultoria BI,5,51715,32299.97
+PED-1065,2026-02-25,Tokyo - JP,Kenji Takahashi,Yuki Sato,Hardware & IoT,11,9790,4097.43
+PED-1369,2026-02-25,Lisbon - PT,João Ferreira,Tiago Oliveira,Licenças Cloud,7,56504,36599.9
+PED-1395,2026-02-25,New York - US,Sarah Jenkins,Emily Davis,Hardware & IoT,4,21348,7875.79
+PED-1196,2026-03-02,New York - US,Sarah Jenkins,David Wilson,Suporte Premium,14,45682,21318.53
+PED-1075,2026-03-07,New York - US,Sarah Jenkins,David Wilson,Hardware & IoT,14,118398,50189.9
+PED-1379,2026-03-15,Tokyo - JP,Kenji Takahashi,Aoi Kobayashi,Consultoria BI,11,83446,46315.41
+PED-1039,2026-03-21,Udine - IT,Chiara Moretti,Sofia Gallo,Consultoria BI,15,29820,14369.16
+PED-1144,2026-03-24,Lisbon - PT,João Ferreira,Mariana Santos,Licenças Cloud,1,5132,3373.34
+PED-1128,2026-03-25,São Paulo - BR,Fernanda Lima,Diego Martins,Suporte Premium,7,41916,22020.98
+PED-1352,2026-03-29,New York - US,Sarah Jenkins,Michael Brown,Enterprise SaaS,2,10078,6695.83
+PED-1114,2026-03-31,Lisbon - PT,João Ferreira,Tiago Oliveira,Enterprise SaaS,6,29610,20272.63
+PED-1172,2026-03-31,São Paulo - BR,Carlos Mendes,Juliana Rocha,Enterprise SaaS,2,18982,12585.57
+PED-1350,2026-03-31,Lisbon - PT,João Ferreira,Mariana Santos,Consultoria BI,12,115152,68948.87
+PED-1415,2026-04-01,São Paulo - BR,Fernanda Lima,Camila Alves,Consultoria BI,6,13290,7849.32
+PED-1402,2026-04-03,São Paulo - BR,Carlos Mendes,Bruno Costa,Enterprise SaaS,5,10470,7562.07
+PED-1256,2026-04-05,New York - US,Sarah Jenkins,Emily Davis,Enterprise SaaS,10,100040,65919.46
+PED-1115,2026-04-07,Lisbon - PT,João Ferreira,Tiago Oliveira,Licenças Cloud,1,3873,2531.73
+PED-1049,2026-04-12,Lisbon - PT,João Ferreira,Mariana Santos,Hardware & IoT,13,48100,20023.22
+PED-1240,2026-04-18,Lisbon - PT,João Ferreira,Mariana Santos,Consultoria BI,11,22165,12633.94
+PED-1308,2026-04-25,Tokyo - JP,Kenji Takahashi,Haruto Watanabe,Hardware & IoT,5,20655,6321.52
+PED-1209,2026-04-29,São Paulo - BR,Fernanda Lima,Diego Martins,Consultoria BI,4,28504,19351.51
+PED-1317,2026-05-05,New York - US,Sarah Jenkins,Michael Brown,Consultoria BI,4,28092,16685.47
+PED-1074,2026-05-08,Lisbon - PT,João Ferreira,Tiago Oliveira,Hardware & IoT,5,39700,13384.0
+PED-1173,2026-05-09,Tokyo - JP,Kenji Takahashi,Yuki Sato,Consultoria BI,5,30570,19423.17
+PED-1214,2026-05-09,Lisbon - PT,João Ferreira,Mariana Santos,Enterprise SaaS,14,125846,93043.96
+PED-1297,2026-05-10,New York - US,Sarah Jenkins,Emily Davis,Licenças Cloud,7,14798,10159.51
+PED-1158,2026-05-12,Lisbon - PT,João Ferreira,Mariana Santos,Licenças Cloud,8,53848,35143.77
+PED-1390,2026-05-14,Udine - IT,Chiara Moretti,Matteo Ricci,Hardware & IoT,7,15841,6117.04
+PED-1023,2026-05-16,Udine - IT,Marco Rossi,Elena Conti,Consultoria BI,7,82628,50401.06
+PED-1375,2026-05-26,Udine - IT,Marco Rossi,Giulia Bianchi,Hardware & IoT,13,23036,8155.09
+PED-1014,2026-05-27,Lisbon - PT,João Ferreira,Tiago Oliveira,Hardware & IoT,3,27444,9295.37
+PED-1170,2026-05-28,Lisbon - PT,João Ferreira,Tiago Oliveira,Enterprise SaaS,3,15831,12040.1
+PED-1055,2026-06-08,New York - US,Sarah Jenkins,Emily Davis,Suporte Premium,9,24246,11566.29
+PED-1405,2026-06-08,São Paulo - BR,Fernanda Lima,Diego Martins,Suporte Premium,1,5867,3128.38
+PED-1224,2026-06-13,Tokyo - JP,Kenji Takahashi,Haruto Watanabe,Consultoria BI,3,26787,16565.45
+PED-1024,2026-06-16,Lisbon - PT,João Ferreira,Mariana Santos,Hardware & IoT,4,7396,2275.14
+PED-1117,2026-06-16,Tokyo - JP,Kenji Takahashi,Yuki Sato,Suporte Premium,13,61360,33254.45
+PED-1230,2026-06-16,São Paulo - BR,Carlos Mendes,Ana Silva,Hardware & IoT,13,147810,46303.8
+PED-1393,2026-06-20,New York - US,Sarah Jenkins,David Wilson,Hardware & IoT,15,113175,41106.88
+PED-1266,2026-06-22,New York - US,Sarah Jenkins,Michael Brown,Licenças Cloud,12,49680,31401.51
+PED-1046,2026-06-23,Lisbon - PT,João Ferreira,Mariana Santos,Enterprise SaaS,2,6484,4727.6
+PED-1068,2026-06-25,Lisbon - PT,João Ferreira,Tiago Oliveira,Hardware & IoT,12,102924,33966.36
+PED-1394,2026-06-25,Udine - IT,Marco Rossi,Giulia Bianchi,Hardware & IoT,13,36621,13107.2
+PED-1175,2026-06-26,Tokyo - JP,Kenji Takahashi,Aoi Kobayashi,Licenças Cloud,7,36925,21900.73
+PED-1161,2026-06-27,São Paulo - BR,Carlos Mendes,Bruno Costa,Suporte Premium,3,5628,2393.24
+PED-1337,2026-06-29,New York - US,Sarah Jenkins,Michael Brown,Hardware & IoT,2,7740,2524.76
+PED-1123,2026-07-03,Lisbon - PT,João Ferreira,Tiago Oliveira,Consultoria BI,9,87327,48505.08
+PED-1105,2026-07-11,Lisbon - PT,João Ferreira,Tiago Oliveira,Enterprise SaaS,4,22080,16811.52
+PED-1334,2026-07-11,Tokyo - JP,Kenji Takahashi,Haruto Watanabe,Suporte Premium,7,55125,24097.76
+PED-1368,2026-07-12,Lisbon - PT,João Ferreira,Tiago Oliveira,Enterprise SaaS,8,24288,16006.42
+PED-1164,2026-07-17,Tokyo - JP,Kenji Takahashi,Aoi Kobayashi,Enterprise SaaS,6,46752,31908.46
+PED-1018,2026-07-18,São Paulo - BR,Fernanda Lima,Diego Martins,Hardware & IoT,9,22887,9477.59
+PED-1106,2026-07-18,São Paulo - BR,Carlos Mendes,Bruno Costa,Suporte Premium,11,44451,21559.97
+PED-1145,2026-07-20,New York - US,Sarah Jenkins,David Wilson,Licenças Cloud,14,157654,116357.86
+PED-1153,2026-07-20,São Paulo - BR,Carlos Mendes,Juliana Rocha,Suporte Premium,1,1628,907.38
+PED-1221,2026-07-26,São Paulo - BR,Fernanda Lima,Rafael Souza,Enterprise SaaS,13,52884,42156.91
+PED-1364,2026-07-26,Lisbon - PT,João Ferreira,Tiago Oliveira,Suporte Premium,10,21880,11693.15
+PED-1160,2026-07-27,São Paulo - BR,Carlos Mendes,Bruno Costa,Licenças Cloud,7,17976,11649.41
+PED-1282,2026-07-28,New York - US,Sarah Jenkins,Michael Brown,Consultoria BI,13,73229,43465.53
+PED-1319,2026-08-01,Udine - IT,Chiara Moretti,Matteo Ricci,Hardware & IoT,12,117048,39522.81
+PED-1359,2026-08-04,Udine - IT,Chiara Moretti,Matteo Ricci,Hardware & IoT,11,127259,41540.76
+PED-1072,2026-08-12,Tokyo - JP,Kenji Takahashi,Yuki Sato,Licenças Cloud,7,72583,53654.25
+PED-1204,2026-08-18,Udine - IT,Chiara Moretti,Sofia Gallo,Licenças Cloud,13,70408,49681.63
+PED-1212,2026-08-18,Tokyo - JP,Kenji Takahashi,Yuki Sato,Enterprise SaaS,5,21665,17050.2
+PED-1315,2026-08-19,New York - US,Sarah Jenkins,Emily Davis,Consultoria BI,7,10843,6424.53
+PED-1255,2026-08-21,New York - US,Sarah Jenkins,Michael Brown,Licenças Cloud,3,15399,10710.03
+PED-1289,2026-08-22,Lisbon - PT,João Ferreira,Mariana Santos,Suporte Premium,14,29974,15139.91
+PED-1400,2026-08-22,São Paulo - BR,Carlos Mendes,Juliana Rocha,Enterprise SaaS,1,5095,3378.74
+PED-1267,2026-08-23,São Paulo - BR,Carlos Mendes,Juliana Rocha,Hardware & IoT,9,55125,24234.3
+PED-1125,2026-08-26,Tokyo - JP,Kenji Takahashi,Aoi Kobayashi,Hardware & IoT,8,11248,2983.52
+PED-1307,2026-08-27,Udine - IT,Marco Rossi,Luca Ferrari,Hardware & IoT,13,109018,46108.97
+PED-1264,2026-08-29,New York - US,Sarah Jenkins,David Wilson,Enterprise SaaS,10,86710,56717.22
+PED-1064,2026-08-31,Lisbon - PT,João Ferreira,Tiago Oliveira,Licenças Cloud,15,166770,110924.43
+PED-1327,2026-09-01,São Paulo - BR,Carlos Mendes,Juliana Rocha,Hardware & IoT,2,17978,7354.19
+PED-1092,2026-09-02,Tokyo - JP,Kenji Takahashi,Yuki Sato,Enterprise SaaS,5,22150,15524.5
+PED-1268,2026-09-06,Lisbon - PT,João Ferreira,Tiago Oliveira,Hardware & IoT,8,76272,23527.27
+PED-1273,2026-09-08,Udine - IT,Marco Rossi,Elena Conti,Consultoria BI,15,150120,92959.45
+PED-1120,2026-09-15,Tokyo - JP,Kenji Takahashi,Haruto Watanabe,Suporte Premium,3,21252,9310.97
+PED-1322,2026-09-16,Tokyo - JP,Kenji Takahashi,Yuki Sato,Suporte Premium,9,67851,27301.22
+PED-1096,2026-09-18,New York - US,Sarah Jenkins,Michael Brown,Hardware & IoT,5,22635,7066.11
+PED-1034,2026-09-23,Udine - IT,Marco Rossi,Luca Ferrari,Hardware & IoT,1,10289,3983.36
+PED-1177,2026-09-23,Lisbon - PT,João Ferreira,Mariana Santos,Hardware & IoT,7,74333,18654.34
+PED-1367,2026-09-23,Lisbon - PT,João Ferreira,Mariana Santos,Licenças Cloud,5,15490,9099.13
+PED-1129,2026-09-26,Lisbon - PT,João Ferreira,Mariana Santos,Hardware & IoT,11,60588,26627.53
+PED-1381,2026-09-26,New York - US,Sarah Jenkins,David Wilson,Enterprise SaaS,12,99732,74496.62
+PED-1346,2026-10-02,Lisbon - PT,João Ferreira,Tiago Oliveira,Licenças Cloud,5,36185,22543.37
+PED-1341,2026-10-06,Udine - IT,Marco Rossi,Giulia Bianchi,Licenças Cloud,5,38495,23480.04
+PED-1238,2026-10-08,São Paulo - BR,Fernanda Lima,Diego Martins,Suporte Premium,6,50742,28452.68
+PED-1179,2026-10-15,Tokyo - JP,Kenji Takahashi,Yuki Sato,Licenças Cloud,9,41130,26736.66
+PED-1116,2026-10-17,Tokyo - JP,Kenji Takahashi,Yuki Sato,Consultoria BI,9,26514,17645.98
+PED-1109,2026-10-21,Lisbon - PT,João Ferreira,Tiago Oliveira,Enterprise SaaS,10,14530,11593.26
+PED-1354,2026-10-21,Udine - IT,Chiara Moretti,Matteo Ricci,Licenças Cloud,2,11280,7142.44
+PED-1205,2026-10-26,Lisbon - PT,João Ferreira,Mariana Santos,Hardware & IoT,13,139178,37255.13
+PED-1191,2026-11-04,Tokyo - JP,Kenji Takahashi,Aoi Kobayashi,Suporte Premium,13,19136,9375.62
+PED-1121,2026-11-06,Udine - IT,Marco Rossi,Luca Ferrari,Licenças Cloud,6,54708,33012.7
+PED-1366,2026-11-12,Tokyo - JP,Kenji Takahashi,Aoi Kobayashi,Hardware & IoT,10,70860,23001.71
+PED-1176,2026-11-15,São Paulo - BR,Fernanda Lima,Camila Alves,Enterprise SaaS,5,59555,45005.55
+PED-1338,2026-11-15,Tokyo - JP,Kenji Takahashi,Yuki Sato,Enterprise SaaS,6,59280,37856.97
+PED-1293,2026-11-17,Tokyo - JP,Kenji Takahashi,Aoi Kobayashi,Enterprise SaaS,9,75375,56874.47
+PED-1377,2026-11-19,São Paulo - BR,Carlos Mendes,Bruno Costa,Enterprise SaaS,5,57730,37257.65
+PED-1250,2026-11-20,Lisbon - PT,João Ferreira,Tiago Oliveira,Hardware & IoT,8,22456,6590.71
+PED-1261,2026-11-21,Udine - IT,Chiara Moretti,Sofia Gallo,Hardware & IoT,7,76300,29594.01
+PED-1207,2026-11-22,São Paulo - BR,Fernanda Lima,Rafael Souza,Hardware & IoT,5,40805,17181.4
+PED-1241,2026-11-25,New York - US,Sarah Jenkins,David Wilson,Suporte Premium,3,8742,4253.19
+PED-1353,2026-11-28,Lisbon - PT,João Ferreira,Tiago Oliveira,Consultoria BI,7,58702,37244.57
+PED-1389,2026-11-29,Tokyo - JP,Kenji Takahashi,Yuki Sato,Consultoria BI,14,38850,26325.96
+PED-1356,2026-12-03,Tokyo - JP,Kenji Takahashi,Haruto Watanabe,Enterprise SaaS,8,65696,44921.74
+PED-1194,2026-12-09,Lisbon - PT,João Ferreira,Tiago Oliveira,Consultoria BI,15,81510,45440.46
+PED-1217,2026-12-13,Lisbon - PT,João Ferreira,Tiago Oliveira,Licenças Cloud,1,11214,7035.4
+PED-1199,2026-12-14,São Paulo - BR,Fernanda Lima,Diego Martins,Consultoria BI,1,6740,3651.55
+PED-1213,2026-12-16,Tokyo - JP,Kenji Takahashi,Haruto Watanabe,Hardware & IoT,5,13980,3488.71
+PED-1290,2026-12-17,New York - US,Sarah Jenkins,David Wilson,Enterprise SaaS,1,9772,7823.24
+PED-1042,2026-12-19,São Paulo - BR,Fernanda Lima,Diego Martins,Enterprise SaaS,15,45000,30280.19
+PED-1323,2026-12-20,New York - US,Sarah Jenkins,Michael Brown,Suporte Premium,14,165802,80598.78
+PED-1420,2026-12-21,Udine - IT,Chiara Moretti,Sofia Gallo,Enterprise SaaS,3,16152,10314.75
+PED-1020,2026-12-22,São Paulo - BR,Fernanda Lima,Camila Alves,Enterprise SaaS,2,13494,10737.77
+PED-1036,2026-12-23,Udine - IT,Marco Rossi,Elena Conti,Enterprise SaaS,14,53816,34103.43
+PED-1376,2026-12-26,New York - US,Sarah Jenkins,Emily Davis,Consultoria BI,5,50915,27161.55

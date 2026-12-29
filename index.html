@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+ <meta charset="UTF-8" />
+ <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+ <title>BMVC BI - Analytics Global de Pedidos &amp; Vendas</title>
+ <link rel="stylesheet" href="src/View/assets/css/style.css" />
+</head>
+
+<body>
+ <div class="app-shell">
+  <!-- Sidebar / Filtros -->
+  <aside class="sidebar">
+   <div class="brand">
+    <div class="brand-logo" aria-hidden="true">
+     <svg viewBox="0 0 32 32" width="28" height="28">
+      <rect x="2" y="2" width="28" height="28" rx="7" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8"
+       stroke-width="1.8" />
+      <rect x="7" y="16" width="4" height="9" rx="1.2" fill="#38bdf8" />
+      <rect x="14" y="11" width="4" height="14" rx="1.2" fill="#34d399" />
+      <rect x="21" y="7" width="4" height="18" rx="1.2" fill="#a78bfa" />
+     </svg>
+    </div>
+    <div>
+     <h1>BMVC BI</h1>
+     <span class="badge-arch">Builder · Model · View · Controller</span>
+    </div>
+   </div>
+
+   <section class="panel-section">
+    <h2 class="section-title">Granularidade Temporal</h2>
+    <div class="segmented-control" id="granularity-control" role="group" aria-label="Granularidade temporal">
+     <button type="button" data-granularity="day">Dia</button>
+     <button type="button" data-granularity="week">Semana</button>
+     <button type="button" data-granularity="month" class="active">Mês</button>
+     <button type="button" data-granularity="year">Ano</button>
+    </div>
+   </section>
+
+   <section class="panel-section">
+    <h2 class="section-title">Filtros Globais</h2>
+
+    <div class="filter-group">
+     <label for="filter-start">Data Inicial</label>
+     <input type="date" id="filter-start" />
+    </div>
+
+    <div class="filter-group">
+     <label for="filter-end">Data Final</label>
+     <input type="date" id="filter-end" />
+    </div>
+
+    <div class="filter-group">
+     <label for="filter-branch">Filial</label>
+     <select id="filter-branch">
+      <option value="ALL">Todas as Filiais</option>
+     </select>
+    </div>
+
+    <div class="filter-group">
+     <label for="filter-manager">Gerência</label>
+     <select id="filter-manager">
+      <option value="ALL">Todas as Gerências</option>
+     </select>
+    </div>
+
+    <div class="filter-group">
+     <label for="filter-employee">Funcionário</label>
+     <select id="filter-employee">
+      <option value="ALL">Todos os Funcionários</option>
+     </select>
+    </div>
+
+    <button type="button" id="btn-reset-filters" class="btn btn-secondary full-width">
+     Limpar Filtros
+    </button>
+   </section>
+
+   <section class="panel-section source-status-box">
+    <div class="source-indicator">
+     <span class="dot" id="source-dot"></span>
+     <span id="source-label">Fonte: Local / Memória</span>
+    </div>
+    <small id="record-count-label">0 registros carregados</small>
+   </section>
+  </aside>
+
+  <!-- Área Principal -->
+  <main class="main-content">
+   <header class="topbar">
+    <div>
+     <h2 id="page-title">Dashboard - Sales</h2>
+     <p class="subtitle">Monitoramento integrado de Faturamento, Lucro e Desempenho por Filial, Gerência e Funcionário
+     </p>
+    </div>
+    <div class="topbar-actions">
+     <button type="button" id="btn-open-source-modal" class="btn btn-primary">
+      ⚙ Data / SQL
+     </button>
+     <button type="button" id="btn-export-csv" class="btn btn-outline">
+      ↓ Exportar CSV
+     </button>
+    </div>
+   </header>
+
+   <!-- KPIs -->
+   <section class="kpi-grid" id="kpi-container" aria-label="Indicadores Principais"></section>
+
+   <!-- Gráfico Principal (Série Temporal) -->
+   <section class="card chart-card-wide">
+    <div class="card-header">
+     <div>
+      <h3>Evolução de Faturamento &amp; Lucro</h3>
+      <span class="card-subtitle" id="timeline-subtitle">Agrupamento: Mensal</span>
+     </div>
+     <div class="legend-inline">
+      <span class="legend-item"><i class="swatch swatch-rev"></i> Faturamento</span>
+      <span class="legend-item"><i class="swatch swatch-prof"></i> Lucro</span>
+     </div>
+    </div>
+    <div class="chart-viewport" id="chart-timeline"></div>
+   </section>
+
+   <!-- Linha de Gráficos por Dimensão -->
+   <section class="charts-grid-2">
+    <div class="card">
+     <div class="card-header">
+      <div>
+       <h3>Faturamento por Filial</h3>
+       <span class="card-subtitle">Clique em uma barra para filtrar a filial</span>
+      </div>
+     </div>
+     <div class="chart-viewport" id="chart-branch"></div>
+    </div>
+
+    <div class="card">
+     <div class="card-header">
+      <div>
+       <h3>Participação no Lucro por Filial</h3>
+       <span class="card-subtitle">Distribuição percentual</span>
+      </div>
+     </div>
+     <div class="chart-viewport" id="chart-donut"></div>
+    </div>
+   </section>
+
+   <!-- Gráficos Gerência e Funcionário -->
+   <section class="charts-grid-2">
+    <div class="card">
+     <div class="card-header">
+      <div>
+       <h3>Desempenho por Gerência</h3>
+       <span class="card-subtitle">Faturamento vs Lucro</span>
+      </div>
+     </div>
+     <div class="chart-viewport" id="chart-manager"></div>
+    </div>
+
+    <div class="card">
+     <div class="card-header">
+      <div>
+       <h3>Top 10 Funcionários</h3>
+       <span class="card-subtitle">Ranking por Faturamento no filtro atual</span>
+      </div>
+     </div>
+     <div class="chart-viewport" id="chart-employee"></div>
+    </div>
+   </section>
+
+   <!-- Tabela Analítica -->
+   <section class="card table-card">
+    <div class="card-header">
+     <div>
+      <h3>Pedidos Detalhados</h3>
+      <span class="card-subtitle" id="table-count-info">Exibindo 0 registros</span>
+     </div>
+     <input type="search" id="table-search" class="search-input" placeholder="Buscar pedido, filial, gerente..." />
+    </div>
+    <div class="table-responsive">
+     <table class="data-table">
+      <thead>
+       <tr>
+        <th>Pedido</th>
+        <th>Data</th>
+        <th>Filial</th>
+        <th>Gerência</th>
+        <th>Funcionário</th>
+        <th>Categoria</th>
+        <th class="num">Qtd</th>
+        <th class="num">Faturamento</th>
+        <th class="num">Lucro</th>
+        <th class="num">Margem</th>
+       </tr>
+      </thead>
+      <tbody id="table-body"></tbody>
+     </table>
+    </div>
+   </section>
+  </main>
+ </div>
+
+ <!-- Modal de Fonte de Dados (LocalStorage / Upload / Remoto / SQL API) -->
+ <div class="modal-backdrop hidden" id="source-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+  <div class="modal">
+   <div class="modal-header">
+    <h3 id="modal-title">Configurar Fonte de Dados (Conector Flexível)</h3>
+    <button type="button" class="modal-close" id="btn-close-modal" aria-label="Fechar">&times;</button>
+   </div>
+
+   <div class="modal-tabs" id="source-tabs">
+    <button type="button" class="tab active" data-tab="upload">Upload JSON / CSV</button>
+    <button type="button" class="tab" data-tab="remote">URL Remota</button>
+    <button type="button" class="tab" data-tab="sql">Conector SQL (API)</button>
+    <button type="button" class="tab" data-tab="storage">LocalStorage</button>
+   </div>
+
+   <div class="modal-body">
+    <!-- Tab Upload -->
+    <div class="tab-panel active" data-panel="upload">
+     <p class="help-text">Suba um arquivo <strong>.json</strong> ou <strong>.csv</strong> seguindo o layout padrão
+      (<code>id, date, branch, manager, employee, category, orders, revenue, profit</code>). Os dados são processados no
+      navegador e salvos no <code>localStorage</code>.</p>
+     <input type="file" id="file-upload-input" accept=".json,.csv" class="file-input" />
+     <div class="checkbox-row">
+      <input type="checkbox" id="persist-local-check" checked />
+      <label for="persist-local-check">Salvar automaticamente no LocalStorage</label>
+     </div>
+     <button type="button" id="btn-load-upload" class="btn btn-primary">Carregar Arquivo</button>
+    </div>
+
+    <!-- Tab URL Remota -->
+    <div class="tab-panel" data-panel="remote">
+     <p class="help-text">Aponte para um arquivo hospedado em um servidor web (pasta pública, CDN ou bucket S3/GCS) no
+      formato JSON ou CSV.</p>
+     <div class="filter-group">
+      <label for="remote-url-input">URL do Arquivo (JSON ou CSV)</label>
+      <input type="url" id="remote-url-input" placeholder="https://seu-servidor.com/data/sales.json" />
+     </div>
+     <button type="button" id="btn-load-remote" class="btn btn-primary">Buscar e Atualizar Dashboard</button>
+    </div>
+
+    <!-- Tab SQL API -->
+    <div class="tab-panel" data-panel="sql">
+     <p class="help-text">Conector pronto para SaaS/Planos Pagos: informe o endpoint da sua API REST/PHP/Python que
+      executa a consulta SQL e retorna o JSON no layout padrão.</p>
+     <div class="filter-group">
+      <label for="sql-endpoint-input">Endpoint da API de Banco de Dados</label>
+      <input type="url" id="sql-endpoint-input" placeholder="https://api.seusistema.com/bi/query" />
+     </div>
+     <div class="filter-group">
+      <label for="sql-token-input">Bearer Token (opcional)</label>
+      <input type="password" id="sql-token-input" placeholder="sk_live_..." />
+     </div>
+     <div class="filter-group">
+      <label for="sql-query-input">Consulta SQL</label>
+      <textarea id="sql-query-input" rows="4">SELECT id, order_date AS date, branch, manager, employee, category, orders, revenue, profit
+FROM bi_sales_orders
+WHERE order_date >= '2024-01-01';</textarea>
+     </div>
+     <button type="button" id="btn-load-sql" class="btn btn-primary">Executar Consulta via API</button>
+    </div>
+
+    <!-- Tab LocalStorage -->
+    <div class="tab-panel" data-panel="storage">
+     <p class="help-text">Gerencie os dados salvos localmente no navegador ou restaure a base de demonstração padrão.
+     </p>
+     <div class="btn-row">
+      <button type="button" id="btn-load-default" class="btn btn-secondary">Restaurar Base Demo
+       (data/sales.json)</button>
+      <button type="button" id="btn-clear-storage" class="btn btn-danger">Limpar LocalStorage</button>
+     </div>
+    </div>
+
+    <div id="modal-feedback" class="feedback hidden"></div>
+   </div>
+  </div>
+ </div>
+
+ <!-- Tooltip flutuante para gráficos SVG -->
+ <div id="chart-tooltip" class="chart-tooltip hidden" role="tooltip"></div>
+
+ <!-- Camadas B-MVC em Vanilla JS (ES Modules) -->
+ <script type="module" src="src/Controller/DashboardController.js"></script>
+</body>
+
+</html>
